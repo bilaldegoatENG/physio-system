@@ -1,6 +1,6 @@
 # Clinical workflow: assessments, prescriptions, performance, videos and administration
 
-This document describes the November 2026 extension of PhysioCoach into a personalised
+This document describes the November 2026 extension of Kinopsis into a personalised
 physiotherapy management platform. It builds on the existing stack (React + Spring Boot +
 Flyway, MySQL / H2 / PostgreSQL) and the existing entities; nothing was rebuilt.
 

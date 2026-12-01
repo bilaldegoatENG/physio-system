@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { Field } from "../components/ui";
 import { EMAIL_RE } from "../lib/validation";
+import Brand from "../components/Brand";
 
 export default function Login() {
   const { login } = useAuth();
@@ -37,7 +38,7 @@ export default function Login() {
     <div className="auth-wrap">
       <div className="card auth-card">
         <div className="brand">
-          <span className="brand-mark" aria-hidden="true">PC</span> PhysioCoach
+          <Brand />
         </div>
         <h1>Sign in</h1>
         <p className="sub">Your rehabilitation exercises, with a coach that watches and talks you through them.</p>

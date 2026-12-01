@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { offlineQueue, syncPendingSessions } from "../platform/sync";
 import NotificationBell from "./NotificationBell";
+import Brand from "./Brand";
 
 const Icon = {
   home: <path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />,
@@ -83,8 +84,7 @@ export default function Layout() {
     <>
       <header className="app-header no-print">
         <Link to="/dashboard" className="brand">
-          <span className="brand-mark" aria-hidden="true">PC</span>
-          <span>PhysioCoach</span>
+          <Brand />
         </Link>
         <nav className="top-nav" aria-label="Main">
           {items.filter((i) => i.to !== "/profile").map((i) => (

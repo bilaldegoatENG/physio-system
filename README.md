@@ -1,4 +1,4 @@
-g# PhysioCoach: AI physiotherapy assistant
+# Kinopsis: AI rehabilitation coach
 
 React (Vite) + Spring Boot 3 + MySQL 8, with **on-device** MediaPipe pose analysis and a
 real-time **voice coach**. A patient opens an assigned exercise, stands in front of the

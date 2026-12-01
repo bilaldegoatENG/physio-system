@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PhysioCoach sync agent for the UNO Q kiosk (Option B: the patient's own login).
+"""Kinopsis sync agent for the UNO Q kiosk (Option B: the patient's own login).
 
 DOWN  copies the paired patient's approved prescriptions from the cloud into the board's
       local backend (so the patient can exercise with no internet).

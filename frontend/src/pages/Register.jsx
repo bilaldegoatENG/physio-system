@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { Field } from "../components/ui";
 import { validateRegistration } from "../lib/validation";
+import Brand from "../components/Brand";
 
 export default function Register() {
   const { register } = useAuth();
@@ -39,7 +40,7 @@ export default function Register() {
     <div className="auth-wrap">
       <div className="card auth-card">
         <div className="brand">
-          <span className="brand-mark" aria-hidden="true">PC</span> PhysioCoach
+          <Brand />
         </div>
         <h1>Create your account</h1>
         <p className="sub">Patients can register here. Therapist accounts are set up by an administrator.</p>

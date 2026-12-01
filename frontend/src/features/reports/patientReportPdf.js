@@ -7,7 +7,7 @@ const MUTED = [91, 107, 130];
 
 export function buildPatientReportPdf(report) {
   const m = report.measurements;
-  const pdf = new PdfDocument({ footerText: `PhysioCoach · Confidential patient information · ${m.patient.name}` });
+  const pdf = new PdfDocument({ footerText: `Kinopsis · Confidential patient information · ${m.patient.name}` });
 
   pdf.title(report.title, `Generated ${formatDateTime(report.createdAt)}${report.authorName ? ` by ${report.authorName}` : ""}`);
 

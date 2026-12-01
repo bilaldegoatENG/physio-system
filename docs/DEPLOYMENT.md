@@ -1,4 +1,4 @@
-# Deploying PhysioCoach (Vercel + Supabase + a Java host)
+# Deploying Kinopsis (Vercel + Supabase + a Java host)
 
 The architecture stays as it is: React frontend, Spring Boot API, relational database.
 Production splits it across three services:
