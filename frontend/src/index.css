@@ -249,7 +249,6 @@ details.panel[open] summary { margin-bottom: 10px; }
 .auth-card .brand-name { font-size: 1.2rem; }
 .auth-card h1 { text-align: center; }
 .auth-card .sub { text-align: center; color: var(--muted); margin-bottom: 20px; }
-.demo-hint { margin-top: 14px; font-size: 0.82rem; color: var(--muted); text-align: center; }
 
 /* ---------- charts ---------- */
 .chart svg { width: 100%; height: auto; display: block; }

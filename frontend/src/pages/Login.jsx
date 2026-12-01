@@ -57,7 +57,6 @@ export default function Login() {
         <p className="center" style={{ marginTop: 16 }}>
           No account? <Link to="/register">Create one</Link>
         </p>
-        <p className="demo-hint">Local demo accounts (when SEED_DEMO_DATA=true): patient@demo.local / therapist@demo.local, password from DEMO_USER_PASSWORD in backend/.env.</p>
       </div>
     </div>
   );
