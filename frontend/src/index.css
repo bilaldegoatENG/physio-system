@@ -250,6 +250,35 @@ details.panel[open] summary { margin-bottom: 10px; }
 .auth-card h1 { text-align: center; }
 .auth-card .sub { text-align: center; color: var(--muted); margin-bottom: 20px; }
 
+/* Touch keyboard for the UNO Q kiosk. It is enabled only on the local kiosk URL. */
+.touch-keyboard {
+  position: fixed; z-index: 1000; left: 0; right: 0; bottom: 0;
+  display: flex; flex-direction: column; gap: 5px; padding: 7px 8px max(8px, env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--surface) 97%, var(--text));
+  border-top: 1px solid var(--border); box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.22);
+  user-select: none; touch-action: manipulation;
+}
+.touch-keyboard-row { display: flex; justify-content: center; gap: 5px; min-height: 38px; }
+.touch-keyboard-inset { padding: 0 3.5%; }
+.touch-keyboard-inset-more { padding: 0 7%; }
+.touch-key {
+  flex: 1 1 0; min-width: 0; min-height: 38px; padding: 0 4px;
+  border: 1px solid var(--border); border-radius: 6px; background: var(--surface-2); color: var(--text);
+  font: inherit; font-size: 1rem; font-weight: 600; line-height: 1;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.12); touch-action: manipulation;
+}
+.touch-key:active { background: var(--primary); color: #fff; }
+.touch-key-wide { flex-grow: 1.55; font-size: 0.88rem; }
+.touch-key-space { flex-grow: 4; }
+.touch-key-hide { background: var(--primary); color: #fff; }
+.touch-keyboard-open .auth-wrap { align-items: start; padding-top: 10px; padding-bottom: 245px; }
+@media (max-height: 520px) {
+  .touch-keyboard { gap: 3px; padding: 4px; }
+  .touch-keyboard-row { min-height: 31px; gap: 3px; }
+  .touch-key { min-height: 31px; }
+  .touch-keyboard-open .auth-wrap { padding-bottom: 200px; }
+}
+
 /* ---------- charts ---------- */
 .chart svg { width: 100%; height: auto; display: block; }
 .chart .axis { stroke: var(--border); }

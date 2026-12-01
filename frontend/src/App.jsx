@@ -30,6 +30,7 @@ import AdminDashboard from "./pages/admin/AdminDashboard";
 import Users from "./pages/admin/Users";
 import Assignments from "./pages/admin/Assignments";
 import Activity from "./pages/admin/Activity";
+import TouchKeyboard from "./components/TouchKeyboard";
 
 const STAFF_ROLES = ["THERAPIST", "ADMIN"];
 const PATIENT_ONLY = ["PATIENT"];
@@ -103,6 +104,7 @@ export default function App() {
   return (
     <AuthProvider>
       <AppRoutes />
+      <TouchKeyboard />
     </AuthProvider>
   );
 }

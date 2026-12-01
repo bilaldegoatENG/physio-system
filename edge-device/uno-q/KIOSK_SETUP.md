@@ -1,6 +1,6 @@
 # UNO Q kiosk startup
 
-The startup installer configures the UNO Q's XFCE desktop to open Chromium in kiosk mode after the desktop session starts. It waits for the local web service at `http://localhost:4173`, opens the supplied Kinopsis startup image for five seconds, then the splash page forwards to the website.
+The startup installer configures the UNO Q's XFCE desktop to open Chromium in kiosk mode after the desktop session starts. It waits for the local web service at `http://localhost:4173`, opens the supplied Kinopsis startup image for five seconds, then the splash page forwards to the website. The kiosk URL enables a touch keyboard in the frontend; it appears when a text field receives focus and stays available on the kiosk pages after login.
 
 ## Before installing on the board
 
