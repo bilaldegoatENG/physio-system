@@ -7,6 +7,7 @@ The startup installer configures the UNO Q's XFCE desktop to open Chromium in ki
 Deploy the updated frontend so these files are served by the board's existing web service:
 
 - `/kiosk-splash.html`
+- `/brand/kinopsis-startup.png`
 - `/brand/kinopsis-logo-light.png`
 - `/brand/kinopsis-logo-dark.png`
 - `/brand/kinopsis-icon.png`
